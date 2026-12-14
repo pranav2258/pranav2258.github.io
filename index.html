@@ -169,6 +169,20 @@
     .degree { color: #dbe5ee; font: 600 16px/1.35 var(--font-display); }
     .school { margin-top: 8px; color: var(--teal); font: 500 11px/1.5 var(--font-mono); }
 
+
+    .cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .cert { display: flex; flex-direction: column; padding: 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .cert-status { align-self: flex-start; margin-bottom: 14px; padding: 5px 7px; border-radius: 4px; background: var(--teal-soft); color: var(--teal); font: 600 9px/1 var(--font-mono); letter-spacing: .05em; text-transform: uppercase; }
+    .cert-status.pending { background: var(--amber-soft); color: var(--amber); }
+    .cert-name { color: #dbe5ee; font: 600 16px/1.35 var(--font-display); }
+    .cert-issuer { margin-top: 8px; color: var(--teal); font: 500 11px/1.5 var(--font-mono); }
+    .cert-badge { width: 84px; height: 84px; margin-bottom: 16px; object-fit: contain; }
+    .cert-badge.locked { filter: grayscale(1); opacity: .35; }
+    .cert-meta { margin-top: 10px; color: var(--faint); font: 500 10px/1.5 var(--font-mono); }
+    .cert-link { margin-top: auto; padding-top: 16px; color: var(--teal); text-decoration: none; font: 600 11px/1 var(--font-mono); }
+    .cert-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .cert-note { margin-top: 10px; color: var(--muted); font-size: 13px; }
+
     footer { margin-top: 72px; padding: 58px 0 42px; border-top: 1px solid var(--line); }
     .footer-grid { display: flex; align-items: end; justify-content: space-between; gap: 28px; }
     .footer-title { margin: 0; font: 600 clamp(28px, 5vw, 44px)/1.1 var(--font-display); letter-spacing: -.025em; }
@@ -181,6 +195,7 @@
 
     @media (max-width: 860px) {
       .snapshot-grid { grid-template-columns: repeat(2, 1fr); }
+      .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .hero-grid { grid-template-columns: minmax(0, 1fr) 170px; gap: 36px; }
     }
     @media (max-width: 700px) {
@@ -190,7 +205,7 @@
       .hero { padding: 54px 0 52px; }
       .hero-grid { grid-template-columns: 1fr; }
       .photo-card { grid-row: 1; width: 152px; }
-      .projects-grid, .research-grid, .skills-grid, .education-grid { grid-template-columns: 1fr; }
+      .projects-grid, .research-grid, .skills-grid, .education-grid, .cert-grid { grid-template-columns: 1fr; }
       .job-head { display: block; }
       .job-date { display: block; margin-top: 6px; }
       .footer-grid { display: block; }
@@ -219,6 +234,7 @@
         <a href="#research">research</a>
         <a href="#skills">skills</a>
         <a href="#education">education</a>
+        <a href="#certifications">certifications</a>
         <a href="#contact">contact</a>
       </nav>
     </div>
@@ -460,6 +476,14 @@
       <div class="education-grid">
         <article class="education reveal"><div class="degree">DBA, Information Technology Management</div><div class="school">Westcliff University | California</div></article>
         <article class="education reveal"><div class="degree">M.S., Information Technology &amp; Analytics</div><div class="school">Rutgers Business School | New Jersey</div></article>
+      </div>
+    </section>
+    <section id="certifications">
+      <div class="section-head"><span class="section-no">07</span><h2>Certifications</h2></div>
+      <div class="cert-grid">
+        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-salesforce-platform-admin.png" alt="Salesforce Certified Platform Administrator badge"><div class="cert-name">Salesforce Certified Platform Administrator</div><div class="cert-issuer">Salesforce</div><div class="cert-meta">Issued Nov 2026 | Credential ID 8272048</div><div class="cert-note">Platform configuration, security, data management, and process automation.</div><a class="cert-link" href="https://www.salesforce.com/trailblazer/ve5sv7ca5jsucxxel7" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
+        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-csm.png" alt="Scrum Alliance Certified ScrumMaster badge"><div class="cert-name">Certified ScrumMaster (CSM)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-meta">Issued Dec 2026 | Active through Dec 2028</div><div class="cert-note">Agile and Scrum facilitation, sprint planning, and team coaching.</div><a class="cert-link" href="https://certification.scrumalliance.org/accounts/1859859/certifications/2230422" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
+        <article class="cert reveal"><span class="cert-status pending">In progress | Expected Dec 18, 2026</span><div class="cert-name">Certified Scrum Product Owner (CSPO)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-note">Backlog ownership, prioritization, and product value delivery.</div></article>
       </div>
     </section>
   </main>
