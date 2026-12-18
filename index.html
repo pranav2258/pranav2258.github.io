@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pranav Chavan | Analytics, Operations &amp; Project Delivery</title>
-  <meta name="description" content="Portfolio of Pranav Chavan: project delivery, financial analysis, data analytics, and operations improvement.">
+  <title>Pranav Chavan | Business Systems Analyst</title>
+  <meta name="description" content="Portfolio of Pranav Chavan, Business Systems Analyst: financial analysis, data analytics, systems and project delivery.">
   <meta name="theme-color" content="#0b121c">
   <link rel="canonical" href="https://pranav2258.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pranav2258.github.io/">
-  <meta property="og:title" content="Pranav Chavan | Analytics, Operations &amp; Project Delivery">
-  <meta property="og:description" content="Project delivery, financial analysis, data analytics, and operations improvement.">
+  <meta property="og:title" content="Pranav Chavan | Business Systems Analyst">
+  <meta property="og:description" content="Business Systems Analyst: financial analysis, data analytics, systems and project delivery.">
   <meta property="og:image" content="https://pranav2258.github.io/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pranav Chavan | Analytics, Operations &amp; Project Delivery">
-  <meta name="twitter:description" content="Project delivery, financial analysis, data analytics, and operations improvement.">
+  <meta name="twitter:title" content="Pranav Chavan | Business Systems Analyst">
+  <meta name="twitter:description" content="Business Systems Analyst: financial analysis, data analytics, systems and project delivery.">
   <meta name="twitter:image" content="https://pranav2258.github.io/assets/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -183,6 +183,36 @@
     .cert-link:hover { text-decoration: underline; text-underline-offset: 4px; }
     .cert-note { margin-top: 10px; color: var(--muted); font-size: 13px; }
 
+
+    .cert-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .cert-chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px 6px 7px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--teal-soft); color: var(--text); font: 500 11px/1 var(--font-mono); text-decoration: none; }
+    .cert-chip img { width: 20px; height: 20px; object-fit: contain; }
+    .cert-chip.pending { padding-left: 11px; border-style: dashed; background: var(--amber-soft); color: var(--amber); }
+    .about { max-width: 760px; margin: 0 0 30px; color: var(--muted); font-size: 15px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -12px 0 22px; }
+    .filter-btn { padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; font: 500 11px/1 var(--font-mono); transition: border-color .15s ease, color .15s ease; }
+    .filter-btn:hover { border-color: var(--teal); color: var(--teal); }
+    .filter-btn.active { border-color: var(--teal); background: var(--teal-soft); color: var(--teal); }
+    .project.is-hidden { display: none; }
+    .project-result { margin-top: 14px; color: var(--amber); font: 600 12px/1.45 var(--font-mono); }
+    .demo-note { margin: 22px 0 0; color: var(--faint); font: 500 11px/1.6 var(--font-mono); }
+    .theme-toggle { padding: 5px 9px; border: 1px solid var(--line-strong); border-radius: 6px; background: transparent; color: var(--faint); cursor: pointer; font: 500 10px/1 var(--font-mono); letter-spacing: .04em; }
+    .theme-toggle:hover { border-color: var(--teal); color: var(--teal); }
+    .status-right { display: flex; align-items: center; gap: 22px; }
+    :root[data-theme="light"] {
+      --bg: #f4f7fa; --bg-2: #eaf0f5; --surface: #ffffff; --surface-2: #eef3f7;
+      --line: rgba(15, 27, 42, 0.12); --line-strong: rgba(15, 27, 42, 0.22);
+      --text: #0f1b2a; --muted: #44566a; --faint: #5d7084;
+      --teal: #0b8a79; --teal-soft: rgba(11, 138, 121, 0.10);
+      --amber: #a8650a; --amber-soft: rgba(168, 101, 10, 0.12);
+      --blue: #2563c9; --blue-soft: rgba(37, 99, 201, 0.10); --green: #0f9d6b;
+    }
+    :root[data-theme="light"] body { background: radial-gradient(800px 430px at 10% -5%, rgba(11,138,121,.07), transparent 65%), var(--bg); }
+    :root[data-theme="light"] .statusbar { background: rgba(244, 247, 250, 0.9); }
+    :root[data-theme="light"] .focus-chip, :root[data-theme="light"] .metric { color: var(--muted); }
+    :root[data-theme="light"] .points strong, :root[data-theme="light"] .skill h3, :root[data-theme="light"] .degree, :root[data-theme="light"] .cert-name { color: var(--text); }
+    :root[data-theme="light"] .btn.primary, :root[data-theme="light"] .btn.primary:hover { color: #ffffff; }
+
     footer { margin-top: 72px; padding: 58px 0 42px; border-top: 1px solid var(--line); }
     .footer-grid { display: flex; align-items: end; justify-content: space-between; gap: 28px; }
     .footer-title { margin: 0; font: 600 clamp(28px, 5vw, 44px)/1.1 var(--font-display); letter-spacing: -.025em; }
@@ -201,6 +231,7 @@
     @media (max-width: 700px) {
       .wrap { width: min(100% - 30px, 1080px); }
       nav { display: none; }
+      .status-right { gap: 0; }
       .status-inner { min-height: 39px; }
       .hero { padding: 54px 0 52px; }
       .hero-grid { grid-template-columns: 1fr; }
@@ -227,16 +258,19 @@
 <body>
   <div class="statusbar">
     <div class="wrap status-inner">
-      <div class="status-left"><span class="status-dot"></span><span>OPEN TO ANALYTICS, OPERATIONS, FINANCE &amp; PROJECT DELIVERY ROLES</span></div>
-      <nav aria-label="Primary navigation">
-        <a href="#experience">experience</a>
-        <a href="#projects">projects</a>
-        <a href="#research">research</a>
-        <a href="#skills">skills</a>
-        <a href="#education">education</a>
-        <a href="#certifications">certifications</a>
-        <a href="#contact">contact</a>
-      </nav>
+      <div class="status-left"><span class="status-dot"></span><span>OPEN TO BUSINESS SYSTEMS, DATA, FINANCE &amp; DELIVERY ROLES</span></div>
+      <div class="status-right">
+        <nav aria-label="Primary navigation">
+          <a href="#experience">experience</a>
+          <a href="#certifications">certifications</a>
+          <a href="#projects">projects</a>
+          <a href="#approach">approach</a>
+          <a href="#research">research</a>
+          <a href="#skills">skills</a>
+          <a href="#contact">contact</a>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between dark and light theme">LIGHT</button>
+      </div>
     </div>
   </div>
 
@@ -246,7 +280,7 @@
         <div>
           <div class="eyebrow">San Jose, CA</div>
           <h1>Pranav Chavan</h1>
-          <div class="hero-role">Analytics, Operations &amp; Project Delivery Professional</div>
+          <div class="hero-role">Business Systems Analyst | Finance, Data &amp; Delivery</div>
           <div class="hero-line">Turning complex business questions into structured plans, reliable analysis, and measurable operational improvements.</div>
           <div class="focus-row" aria-label="Career focus areas">
             <span class="focus-chip">Project Management</span>
@@ -254,8 +288,14 @@
             <span class="focus-chip">Data Analytics</span>
             <span class="focus-chip">Operations Analysis</span>
           </div>
+          <div class="cert-row" aria-label="Certifications">
+            <a class="cert-chip" href="#certifications"><img src="assets/badge-salesforce-platform-admin.png" alt="">Salesforce Platform Administrator</a>
+            <a class="cert-chip" href="#certifications"><img src="assets/badge-csm.png" alt="">Certified ScrumMaster</a>
+            <a class="cert-chip pending" href="#certifications">CSPO in progress</a>
+          </div>
           <div class="actions">
             <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" href="assets/Pranav_Chavan_Resume.pdf" download>Download resume</a>
             <a class="btn" href="mailto:pcpranav7980@gmail.com">Email me</a>
             <a class="btn" href="https://github.com/pranav2258" target="_blank" rel="noopener">GitHub &#8599;</a>
           </div>
@@ -269,6 +309,7 @@
 
     <section id="summary">
       <div class="section-head"><span class="section-no">01</span><h2>Impact at a glance</h2></div>
+      <p class="about">I am a business systems analyst who sits between the business and the systems it runs on. At UPS I work on pricing and offers across 15 countries, turning requirements into tested workflows and reporting leaders can act on. Outside work I build finance, data, and delivery projects to show how I think, and most of them are live below.</p>
       <div class="snapshot-grid">
         <article class="snapshot reveal">
           <div class="snapshot-kicker">Global reach</div>
@@ -303,16 +344,16 @@
           </div>
           <div class="job-org">UPS | Parsippany, NJ</div>
           <ul class="points">
-            <li><strong>Global scope:</strong> 15 countries | 4 U.S. states | Salesforce Deal Manager</li>
+            <li><strong>Global scope:</strong> 15 countries | 4 U.S. states | UPS' Deal Manager application (built on Salesforce)</li>
             <li><strong>Migration:</strong> IAS to Deal Manager | workflow mapping | T-SQL validation | UAT | defect triage</li>
             <li><strong>Commercial intelligence:</strong> pricing | revenue | billing | shipments | disputes | costs</li>
             <li><strong>Delivery toolkit:</strong> Power BI | Excel | Python | SAP | Salesforce | Azure DevOps</li>
           </ul>
           <div class="metrics">
             <span class="metric">Defects per feature: <b>5 to 1</b></span>
-            <span class="metric">Partner onboarding: <b>+22%</b></span>
-            <span class="metric">Time-to-quote: <b>+12%</b></span>
-            <span class="metric">Billing accuracy: <b>+9%</b></span>
+            <span class="metric">Partner onboarding: <b>22% faster</b></span>
+            <span class="metric">Time-to-quote: <b>improved 12%</b></span>
+            <span class="metric">Billing accuracy: <b>improved 9%</b></span>
           </div>
         </article>
 
@@ -344,11 +385,22 @@
       </div>
     </section>
 
+    <section id="certifications">
+      <div class="section-head"><span class="section-no">03</span><h2>Certifications</h2></div>
+      <div class="cert-grid">
+        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-salesforce-platform-admin.png" alt="Salesforce Certified Platform Administrator badge"><div class="cert-name">Salesforce Certified Platform Administrator</div><div class="cert-issuer">Salesforce</div><div class="cert-meta">Issued Nov 2026 | Credential ID 8272048</div><div class="cert-note">Platform configuration, security, data management, and process automation.</div><a class="cert-link" href="https://www.salesforce.com/trailblazer/ve5sv7ca5jsucxxel7" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
+        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-csm.png" alt="Scrum Alliance Certified ScrumMaster badge"><div class="cert-name">Certified ScrumMaster (CSM)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-meta">Issued Dec 2026 | Active through Dec 2028</div><div class="cert-note">Agile and Scrum facilitation, sprint planning, and team coaching.</div><a class="cert-link" href="https://certification.scrumalliance.org/accounts/1859859/certifications/2230422" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
+        <article class="cert reveal"><span class="cert-status pending">In progress | Expected Dec 18, 2026</span><div class="cert-name">Certified Scrum Product Owner (CSPO)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-note">Backlog ownership, prioritization, and product value delivery.</div></article>
+      </div>
+    </section>
+
     <section id="projects">
-      <div class="section-head"><span class="section-no">03</span><h2>Selected projects</h2></div>
+      <div class="section-head"><span class="section-no">04</span><h2>Selected projects</h2></div>
+      <div class="filters" role="group" aria-label="Filter projects"><button class="filter-btn active" data-filter="all" type="button">All</button><button class="filter-btn" data-filter="finance" type="button">Finance</button><button class="filter-btn" data-filter="data" type="button">Data</button><button class="filter-btn" data-filter="delivery" type="button">Delivery</button><button class="filter-btn" data-filter="process" type="button">Process</button></div>
       <div class="projects-grid">
-        <article class="project reveal">
+        <article class="project reveal" data-cat="delivery">
           <div class="project-top"><h3 class="project-title">Medium-Voltage Project Execution Simulator</h3><span class="project-type">Project</span></div>
+          <div class="project-result">$3.10M substation expansion modeled from kickoff to closeout</div>
           <ul class="points">
             <li>Modeled a $3.10M substation expansion from kickoff through commissioning, acceptance, and financial closeout.</li>
             <li>Connected schedule, budget, RAID, change control, FAT/SAT readiness, punch lists, and customer documentation.</li>
@@ -358,8 +410,9 @@
           <div class="project-links"><a href="https://github.com/pranav2258/medium-voltage-project-execution-simulator" target="_blank" rel="noopener">Code &#8599;</a><a href="https://pranav2258.github.io/medium-voltage-project-execution-simulator/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-cat="finance data">
           <div class="project-top"><h3 class="project-title">International FP&amp;A Model</h3><span class="project-type">Finance</span></div>
+          <div class="project-result">15 markets | base, upside, and downside scenarios</div>
           <ul class="points">
             <li>Modeled revenue, volume, pricing, costs, FX, budget, and forecast performance across 15 synthetic markets.</li>
             <li>Built actual-versus-budget and forecast variance analysis with market-level KPI drilldowns.</li>
@@ -369,8 +422,9 @@
           <div class="project-links"><a href="https://github.com/pranav2258/international-fpa-model" target="_blank" rel="noopener">Code &#8599;</a><a href="https://international-fpa-model-xa9wsafhukutgvbxzpoitp.streamlit.app/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-cat="data">
           <div class="project-top"><h3 class="project-title">Rental Marketplace Product Analytics</h3><span class="project-type">Data</span></div>
+          <div class="project-result">7 dashboard views | A/B testing | forecasting</div>
           <ul class="points">
             <li>Built an end-to-end ELT and warehouse workflow with staging, intermediate, and analytics-ready marts.</li>
             <li>Analyzed funnel performance, retention, pricing, supply-demand balance, and marketplace operations.</li>
@@ -380,8 +434,9 @@
           <div class="project-links"><a href="https://github.com/pranav2258/rental-marketplace-product-analytics" target="_blank" rel="noopener">Code &#8599;</a><a href="https://pranav2258.github.io/rental-marketplace-product-analytics/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-cat="data process">
           <div class="project-top"><h3 class="project-title">Healthcare RCM Analytics Platform</h3><span class="project-type">Operations</span></div>
+          <div class="project-result">Star schema | denial prediction | appeal assistant</div>
           <ul class="points">
             <li>Modeled claims data in a SQL star schema with automated quality checks and revenue-cycle KPIs.</li>
             <li>Analyzed denials, clean claims, collections, payer performance, and operational improvement opportunities.</li>
@@ -391,8 +446,9 @@
           <div class="project-links"><a href="https://github.com/pranav2258/healthcare-rcm-analytics" target="_blank" rel="noopener">Code &#8599;</a><a href="https://healthcare-rcm-analytics-5jzs4hrr5vswqsdyeqrfyu.streamlit.app/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-cat="delivery">
           <div class="project-top"><h3 class="project-title">Engineering Release Orchestrator</h3><span class="project-type">Delivery</span></div>
+          <div class="project-result">Blocked-milestone detection and risk scoring for releases</div>
           <ul class="points">
             <li>Connected requirements, milestones, ownership, dependencies, risks, issues, testing, and release readiness.</li>
             <li>Implemented blocked-milestone detection, dependency tracking, risk scoring, and release-health indicators.</li>
@@ -402,8 +458,9 @@
           <div class="project-links"><a href="https://github.com/pranav2258/engineering-release-orchestrator" target="_blank" rel="noopener">Code &#8599;</a><a href="https://engineering-release-orchestrator-qepzzwewxxgia6yjq9ytyq.streamlit.app/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-cat="process">
           <div class="project-top"><h3 class="project-title">Deal Approval Workflow Simulator</h3><span class="project-type">Process</span></div>
+          <div class="project-result">SLA breach and cycle-time simulation across 4 approval tiers</div>
           <ul class="points">
             <li>Configured multi-tier routing across auto-approval, manager, director, and finance review.</li>
             <li>Simulated demand to measure SLA breaches, approval cycle time, and decision bottlenecks.</li>
@@ -413,10 +470,39 @@
           <div class="project-links"><a href="https://github.com/pranav2258/deal-approval-simulator" target="_blank" rel="noopener">Code &#8599;</a><a href="https://deal-approval-simulator-ec7cpzqpvtcorbactt5rhl.streamlit.app/" target="_blank" rel="noopener">Live app &#8599;</a></div>
         </article>
       </div>
+      <p class="demo-note">Live demos are hosted on free tiers and can take about 30 seconds to wake up on the first visit.</p>
+    </section>
+
+    <section id="approach">
+      <div class="section-head"><span class="section-no">05</span><h2>How I work</h2></div>
+      <div class="research-grid">
+        <article class="research-card reveal">
+          <div class="research-meta"><span class="research-label">Case study</span><span class="research-label">Finance</span></div>
+          <h3 class="research-title">Forecasting leadership can trust</h3>
+          <ul class="points">
+            <li><strong>Problem:</strong> planning decisions need a forecast that is accurate, explainable, and reconciled to the ledger.</li>
+            <li><strong>Approach:</strong> compared linear regression, random forest, gradient boosting, and statistical baselines on a six-month holdout, then stress tested scenarios.</li>
+            <li><strong>Controls:</strong> metric definitions, documented assumptions, and GL-to-revenue reconciliation before anything reached a deck.</li>
+            <li><strong>Result:</strong> 0.92% MAPE with $0 reconciliation variance, packaged as a QBR deck, executive workbook, and dashboard.</li>
+          </ul>
+          <div class="project-links"><a href="https://github.com/pranav2258/enterprise-fpa-planning-execution" target="_blank" rel="noopener">Research project &#8599;</a></div>
+        </article>
+        <article class="research-card reveal">
+          <div class="research-meta"><span class="research-label">Case study</span><span class="research-label">Process</span></div>
+          <h3 class="research-title">Finding the bottleneck in deal approvals</h3>
+          <ul class="points">
+            <li><strong>Problem:</strong> multi-tier approvals can hide SLA breaches and slow decisions until customers notice.</li>
+            <li><strong>Approach:</strong> configured routing across auto-approval, manager, director, and finance review, then simulated demand against it.</li>
+            <li><strong>Analysis:</strong> measured SLA breaches, approval cycle time, and where requests queue, with what-if controls for thresholds and staffing.</li>
+            <li><strong>Result:</strong> trend views, heatmaps, and plain-language recommendations a process owner can act on.</li>
+          </ul>
+          <div class="project-links"><a href="https://github.com/pranav2258/deal-approval-simulator" target="_blank" rel="noopener">Code &#8599;</a><a href="https://deal-approval-simulator-ec7cpzqpvtcorbactt5rhl.streamlit.app/" target="_blank" rel="noopener">Live app &#8599;</a></div>
+        </article>
+      </div>
     </section>
 
     <section id="research">
-      <div class="section-head"><span class="section-no">04</span><h2>Research blog</h2></div>
+      <div class="section-head"><span class="section-no">06</span><h2>Research blog</h2></div>
       <div class="research-grid">
         <article class="research-card reveal">
           <div class="research-meta"><span class="research-label">Capstone study</span><span class="research-label">Cybersecurity analytics</span></div>
@@ -462,7 +548,7 @@
     </section>
 
     <section id="skills">
-      <div class="section-head"><span class="section-no">05</span><h2>Core capabilities</h2></div>
+      <div class="section-head"><span class="section-no">07</span><h2>Core capabilities</h2></div>
       <div class="skills-grid">
         <article class="skill reveal"><h3>Project delivery</h3><div class="skill-tags"><span class="tag">Project Plans</span><span class="tag">Milestones</span><span class="tag">Dependencies</span><span class="tag">RAID</span><span class="tag">UAT</span><span class="tag">Agile / Scrum</span></div></article>
         <article class="skill reveal"><h3>Financial analysis</h3><div class="skill-tags"><span class="tag">Forecasting</span><span class="tag">Variance Analysis</span><span class="tag">Scenario Planning</span><span class="tag">KPI Reporting</span><span class="tag">Reconciliation</span><span class="tag">Financial Modeling</span></div></article>
@@ -472,18 +558,10 @@
     </section>
 
     <section id="education">
-      <div class="section-head"><span class="section-no">06</span><h2>Education</h2></div>
+      <div class="section-head"><span class="section-no">08</span><h2>Education</h2></div>
       <div class="education-grid">
         <article class="education reveal"><div class="degree">DBA, Information Technology Management</div><div class="school">Westcliff University | California</div></article>
         <article class="education reveal"><div class="degree">M.S., Information Technology &amp; Analytics</div><div class="school">Rutgers Business School | New Jersey</div></article>
-      </div>
-    </section>
-    <section id="certifications">
-      <div class="section-head"><span class="section-no">07</span><h2>Certifications</h2></div>
-      <div class="cert-grid">
-        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-salesforce-platform-admin.png" alt="Salesforce Certified Platform Administrator badge"><div class="cert-name">Salesforce Certified Platform Administrator</div><div class="cert-issuer">Salesforce</div><div class="cert-meta">Issued Nov 2026 | Credential ID 8272048</div><div class="cert-note">Platform configuration, security, data management, and process automation.</div><a class="cert-link" href="https://www.salesforce.com/trailblazer/ve5sv7ca5jsucxxel7" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
-        <article class="cert reveal"><span class="cert-status">Earned</span><img class="cert-badge" src="assets/badge-csm.png" alt="Scrum Alliance Certified ScrumMaster badge"><div class="cert-name">Certified ScrumMaster (CSM)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-meta">Issued Dec 2026 | Active through Dec 2028</div><div class="cert-note">Agile and Scrum facilitation, sprint planning, and team coaching.</div><a class="cert-link" href="https://certification.scrumalliance.org/accounts/1859859/certifications/2230422" target="_blank" rel="noopener">Verify credential &#8599;</a></article>
-        <article class="cert reveal"><span class="cert-status pending">In progress | Expected Dec 18, 2026</span><div class="cert-name">Certified Scrum Product Owner (CSPO)</div><div class="cert-issuer">Scrum Alliance</div><div class="cert-note">Backlog ownership, prioritization, and product value delivery.</div></article>
       </div>
     </section>
   </main>
@@ -493,10 +571,11 @@
       <div class="footer-grid">
         <div>
           <h2 class="footer-title">Let's connect.</h2>
-          <div class="footer-roles">Exploring Project Manager, Financial Analyst, Data Analyst, and Operations Analyst opportunities.</div>
+          <div class="footer-roles">Exploring Business Systems Analyst, Financial Analyst, Data Analyst, Operations Analyst, and Project Manager opportunities.</div>
         </div>
         <div class="footer-actions">
           <a class="btn primary" href="mailto:pcpranav7980@gmail.com">pcpranav7980@gmail.com</a>
+          <a class="btn" href="assets/Pranav_Chavan_Resume.pdf" download>Download resume</a>
           <a class="btn" href="https://github.com/pranav2258" target="_blank" rel="noopener">GitHub &#8599;</a>
         </div>
       </div>
@@ -519,6 +598,31 @@
     } else {
       items.forEach((item) => item.classList.add('in'));
     }
+
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById('themeToggle');
+      function apply(t) { if (t === 'light') root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme'); if (btn) btn.textContent = t === 'light' ? 'DARK' : 'LIGHT'; }
+      var saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      apply(saved === 'light' ? 'light' : 'dark');
+      if (btn) btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        apply(next); try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+      var fbtns = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.project[data-cat]');
+      fbtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.getAttribute('data-filter');
+          fbtns.forEach(function (x) { x.classList.toggle('active', x === b); });
+          cards.forEach(function (c) {
+            var show = f === 'all' || c.getAttribute('data-cat').split(' ').indexOf(f) !== -1;
+            c.classList.toggle('is-hidden', !show);
+            if (show) c.classList.add('in');
+          });
+        });
+      });
+    })();
   </script>
 </body>
 </html>
